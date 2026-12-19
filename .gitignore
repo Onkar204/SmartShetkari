@@ -1,0 +1,45 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+
+# Build outputs
+build/
+dist/
+.expo/
+.expo-shared/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Android / iOS generated files
+.gradle/
+.kotlin/
+*.keystore
+*.jks
+
+# Temporary files
+*.tmp
+*.bak
+
+# Uploaded user documents
+**/uploads/
